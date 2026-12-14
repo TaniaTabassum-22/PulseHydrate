@@ -27,6 +27,7 @@ No framework, package manager, or build step is required.
 
 **📁 Project Structure**
 The repository is organized as follows:
+```
 PulseHydrate/
 │
 ├── index.html              # Home page
@@ -46,14 +47,19 @@ PulseHydrate/
 │
 ├── README.md                # Project documentation
 └── LICENSE                  # Project license
+```
 
 **🚀 **Run Locally****
 This is a static website. You can run it without installing dependencies.
 1. Clone the repository:
+  ```bash
    git clone https://github.com/TaniaTabassum-22/PulseHydrate.git
+  ```
 3. Open the project folder:
+   ```bash
    cd PulseHydrate
-4. Open index.html in your browser.
+   ```
+5. Open index.html in your browser.
    Alternatively, open the folder in Visual Studio Code and use the Live Server extension to preview the website locally.
 🌍 Deployment
 The website is hosted using GitHub Pages.
