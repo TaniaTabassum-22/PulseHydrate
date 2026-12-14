@@ -26,6 +26,7 @@ PulseHydrate is a student startup website concept focused on making hydration co
 No framework, package manager, or build step is required.
 
 **📁 Project Structure**
+The repository is organized as follows:
 PulseHydrate/
 │
 ├── index.html              # Home page
@@ -50,9 +51,9 @@ PulseHydrate/
 This is a static website. You can run it without installing dependencies.
 1. Clone the repository:
    git clone https://github.com/TaniaTabassum-22/PulseHydrate.git
-2. Open the project folder:
+3. Open the project folder:
    cd PulseHydrate
-3. Open index.html in your browser.
+4. Open index.html in your browser.
    Alternatively, open the folder in Visual Studio Code and use the Live Server extension to preview the website locally.
 🌍 Deployment
 The website is hosted using GitHub Pages.
