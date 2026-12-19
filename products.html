@@ -9,7 +9,7 @@
 <body data-page="products">
 
     <div class="announcement">
-        HYDRATE SMART ✦ PERFORM STRONG ✦ MOVE FREELY
+        HYDRATE SMART ✦ PERFORM STRONG
     </div>
 
     <header>
@@ -45,79 +45,111 @@
 
             <div class="product-grid">
 
-                <div class="product-card blue">
+    <!-- BLUEBERRY PRODUCT -->
+    <div class="product-card blue">
 
-                    <div class="product-image">
-                        <img src="Blueberry.png"
-                            alt="PulseHydrate Blueberry Electrolyte Tablets"
-                            class="product-photo">
-                    </div>
+        <div class="product-image">
+            <img src="Blueberry.png"
+                alt="PulseHydrate Blueberry Electrolyte Tablets"
+                class="product-photo">
+        </div>
 
-                    <div class="product-details">
-                        <small>BEFORE ACTIVITY</small>
-                        <h3>PRE / START</h3>
-                        <p>A convenient hydration option before activity.</p>
+        <div class="product-details">
+            <small>BEFORE ACTIVITY</small>
+            <h3>PRE / START</h3>
+            <p>A convenient hydration option before activity.</p>
 
-                    <div class="product-footer">
-                        <strong>₹299</strong>
-                        <button class="add-cart"
-                            data-name="Pre / Start"
-                            data-price="299">
-                            Add to Bag +
-                        </button>
-                    </div>
-                </div>
+            <label class="pack-label">Select Bottle Size</label>
 
+            <select class="pack-select">
+                <option value="299">15 Tablets - ₹299</option>
+                <option value="549">30 Tablets - ₹549</option>
+            </select>
+
+            <div class="product-footer">
+                <strong class="product-price">₹299</strong>
+
+                <button class="add-cart"
+                    data-name="Pre / Start"
+                    data-price="299">
+                    Add to Bag +
+                </button>
             </div>
+        </div>
 
-                <div class="product-card mint green">
-                    <div class="product-image">
-                        <img src="Mint.png"
-                            alt="PulseHydrate Mint Electrolyte Tablets"
-                            class="product-photo">
-                    </div>
+    </div>
 
-                    <div class="product-details">
-                        <small>DURING ACTIVITY</small>
-                        <h3>INTRA / MOVE</h3>
-                        <p>Portable hydration for your workout routine.</p>
 
-                        <div class="product-footer">
-                            <strong>₹599</strong>
-                            <button class="add-cart"
-                                data-name="Intra / Move"
-                                data-price="599">
-                                Add to Bag +
-                            </button>
-                        </div>
-                    </div>
-                </div>
+    <!-- MINT PRODUCT -->
+    <div class="product-card mint green">
 
-                <div class="product-card orange">
-                    <div class="product-image">
-                        <img src="Orange.png"
-                            alt="PulseHydrate Orange Electrolyte Tablets"
-                            class="product-photo">
-                    </div>
+        <div class="product-image">
+            <img src="Mint.png"
+                alt="PulseHydrate Mint Electrolyte Tablets"
+                class="product-photo">
+        </div>
 
-                    <div class="product-details">
-                        <small>AFTER ACTIVITY</small>
-                            <h3>RECOVERY / RESET</h3>
-                            <p>A simple hydration option for your post-workout routine.</p>
+        <div class="product-details">
+            <small>DURING ACTIVITY</small>
+            <h3>INTRA / MOVE</h3>
+            <p>Portable hydration for your workout routine.</p>
 
-                    <div class="product-footer">
-                        <strong>₹999</strong>
-                        <button class="add-cart"
-                            data-name="Recovery / Reset"
-                            data-price="999">
-                            Add to Bag +
-                        </button>
-                    </div>
-                    </div>
+            <label class="pack-label">Select Bottle Size</label>
 
-                </div>
+            <select class="pack-select">
+                <option value="349">15 Tablets - ₹349</option>
+                <option value="649">30 Tablets - ₹649</option>
+            </select>
 
+            <div class="product-footer">
+                <strong class="product-price">₹349</strong>
+
+                <button class="add-cart"
+                    data-name="Intra / Move"
+                    data-price="349">
+                    Add to Bag +
+                </button>
             </div>
+        </div>
+
+    </div>
+
+
+    <!-- ORANGE PRODUCT -->
+    <div class="product-card orange">
+
+        <div class="product-image">
+            <img src="Orange.png"
+                alt="PulseHydrate Orange Electrolyte Tablets"
+                class="product-photo">
+        </div>
+
+        <div class="product-details">
+            <small>AFTER ACTIVITY</small>
+            <h3>RECOVERY / RESET</h3>
+            <p>A simple hydration option for your post-workout routine.</p>
+
+            <label class="pack-label">Select Bottle Size</label>
+
+            <select class="pack-select">
+                <option value="399">15 Tablets - ₹399</option>
+                <option value="749">30 Tablets - ₹749</option>
+            </select>
+
+            <div class="product-footer">
+                <strong class="product-price">₹399</strong>
+
+                <button class="add-cart"
+                    data-name="Recovery / Reset"
+                    data-price="399">
+                    Add to Bag +
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+</div>
 
             <p class="disclaimer">
                 Product concepts and prices are illustrative for this student project.
@@ -133,33 +165,75 @@
             </div>
 
             <div class="calculator">
-                <h3>SUBSCRIPTION PLANNER</h3>
 
-                <label for="pack">Choose Your Pack</label>
-                <select id="pack">
-                    <option value="299">Starter Pack - ₹299</option>
-                    <option value="599">Fitness Pack - ₹599</option>
-                    <option value="999">Pro Pack - ₹999</option>
-                </select>
+    <h3>SUBSCRIPTION PLANNER</h3>
 
-                <label for="months">
-                    Subscription Duration:
-                    <strong><span id="monthValue">3</span> Months</strong>
-                </label>
+    <!-- SELECT PRODUCT -->
 
-                <input type="range" id="months" min="1" max="12" value="3">
+    <label for="pack">Choose Your Pack</label>
 
-                <div class="total">
-                    <small>ESTIMATED TOTAL</small>
-                    <h2 id="totalPrice">₹897</h2>
-                </div>
+    <select id="pack">
+        <option value="299">PRE / START - Blueberry</option>
+        <option value="349">INTRA / MOVE - Mint</option>
+        <option value="399">RECOVERY / RESET - Orange</option>
+    </select>
 
-                <button class="primary-btn" id="addPlan">
-                    Add Sample Plan →
-                </button>
 
-                <p class="disclaimer">Sample calculation only. No payment is collected.</p>
-            </div>
+    <!-- SELECT BOTTLE SIZE -->
+
+    <label for="bottleSize">Choose Bottle Size</label>
+
+    <select id="bottleSize">
+        <option value="1">15 Tablets</option>
+        <option value="2">30 Tablets</option>
+    </select>
+
+
+    <!-- SELECT QUANTITY -->
+
+    <label for="quantity">Number of Bottles</label>
+
+    <input type="number"
+        id="quantity"
+        min="1"
+        max="50"
+        value="1">
+
+
+    <!-- SUBSCRIPTION DURATION -->
+
+    <label for="months">
+        Subscription Duration:
+        <strong><span id="monthValue">3</span> Months</strong>
+    </label>
+
+    <input type="range"
+        id="months"
+        min="1"
+        max="12"
+        value="3">
+
+
+    <!-- TOTAL PRICE -->
+
+    <div class="total">
+
+        <small>ESTIMATED TOTAL</small>
+
+        <h2 id="totalPrice">₹897</h2>
+
+    </div>
+
+
+    <button class="primary-btn" id="addPlan">
+        Calculate Subscription →
+    </button>
+
+    <p class="disclaimer">
+        Sample calculation only. No payment is collected.
+    </p>
+
+</div>
         </section>
 
     </main>
